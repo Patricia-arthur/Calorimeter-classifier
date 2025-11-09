@@ -1,0 +1,2 @@
+# Calorimeter-classifier
+In this project, I implemented a binary classifier from scratch using a calorimeter showers dataset. In experimental particle physics, a calorimeter is a sub-detector designed to measure the energy of incoming particles. However, electromagnetic calorimeters often record noisy signals produced by hadrons instead of electrons. The goal of this project was to develop a classifier capable of distinguishing electron showers (signal) from hadron showers (background) to assist physicists in improving data analysis.
